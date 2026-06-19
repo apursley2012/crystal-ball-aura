@@ -1,0 +1,2677 @@
+{
+  "source_used": "crystal-ball-updated-menu.zip",
+  "portrait_image_used": "09B72993-DC66-4F07-9404-5C34A915DCB9.PNG",
+  "about_image_path": "images/about/alysha.png",
+  "about_js_has_image_at_top": true,
+  "about_content_rewritten": true,
+  "content_updates": {
+    "home": true,
+    "projects": true,
+    "skills": true,
+    "work": true
+  },
+  "script_status": {
+    "about.html": true,
+    "articles.html": false,
+    "casestudies.html": false,
+    "contact.html": false,
+    "home.html": false,
+    "index.html": false,
+    "placeholders.html": false,
+    "projects.html": false,
+    "skills.html": false,
+    "testimonials.html": false,
+    "work.html": false
+  },
+  "about_loader_only_about_html": true,
+  "image_moves": false,
+  "animations": [
+    "shimmer sweep",
+    "sparkles",
+    "glints"
+  ],
+  "js_syntax_failures": [],
+  "missing_html_refs": [],
+  "absolute_internal_refs": [
+    {
+      "file": "about.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "about.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "articles.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "casestudies.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "contact.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "home.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "home.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "index.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "index.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "placeholders.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "projects.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "skills.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "testimonials.html",
+      "ref": "/assets/main.css"
+    },
+    {
+      "file": "work.html",
+      "ref": "/vite.svg"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/main.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/jsx-runtime.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/index.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/proxy.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/use-reduced-motion.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/createLucideIcon.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/moon.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/index2.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Navigation.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/MagicalCursor.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/AmbientParticles.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/NightSky.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/SpellCursorBurst.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Layout.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/home.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/CrystalBall.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Reveal.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/arrow-right.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/RecentProphecies.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/MagicButton.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/sparkles.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/AboutTeaser.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/MysticCTA.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/TarotCard.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/about.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Philosophy.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/LifeTimeline.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/MyInterests.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/projects.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/UpcomingConjurations.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/ProjectCategories.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/MoreSpells.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/PotionBottle.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/skills.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/FamiliarSpirits.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/SpellProficiency.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Certifications.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/work.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/ArcaneAchievements.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/CareerTimeline.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/NotableClients.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/contact.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/OtherRealms.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/AvailabilityStatus.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/FAQ.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/caseStudies.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Methodology.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/OutcomesMetrics.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/RelatedWork.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/SpellBook.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/articles.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/Newsletter.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/TopicsCloud.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/PopularEntries.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/content/testimonials.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/ClientCovens.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/RatingsSummary.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/components/CallToConjure.js"
+    },
+    {
+      "file": "work.html",
+      "ref": "/assets/main.css"
+    }
+  ]
+}
